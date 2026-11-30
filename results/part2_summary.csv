@@ -1,0 +1,3 @@
+network,success_prob,settle_success,settle_failure,final_if_failed
+BA,0.5,7.0,2.5,0.20445000000000005
+ER,0.34,7.0,2.0,0.20606060606060608
