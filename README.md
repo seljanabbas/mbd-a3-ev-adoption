@@ -54,7 +54,7 @@ python record_scenes.py                          # backup videos (about 1 minute
 
 ## Validation against the course code
 
-The provided `ev_core.py` differs from the assignment brief in three ways:
+When writing the code, it was based on **the initial version of the assignment code** `ev_core.py`, before the course repo was updated by Mike. The initial version of the assignment code differed from the brief in three ways:
 
 1. Payoffs are **summed** over neighbours instead of averaged per neighbour (brief, Eq. 2).
 2. Strategy updates are **not synchronous**: `advance()` overwrites each agent's strategy immediately, so agents later in the loop copy neighbours' already-updated strategies (brief, Eq. 6).
